@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="RTR 160 Ignition Driver">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#16124a"/><stop offset="1" stop-color="#3a0f3f"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fcd34d"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#fff"><path d="M0 60H1280M0 120H1280M0 180H1280M0 240H1280M0 300H1280"/><path d="M160 0V360M320 0V360M480 0V360M640 0V360M800 0V360M960 0V360M1120 0V360"/></g>
+  <g transform="translate(120,0)"><!-- coil-current ramps: same peak, different dwell -->
+  <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M700 300L880 150L880 300" stroke="#22d3ee"/>
+    <path d="M700 300L820 150L820 300" stroke="#a78bfa" opacity="0.95"/>
+    <path d="M700 300L770 150L770 300" stroke="#fb923c"/>
+    <path d="M700 300L1000 100" stroke="#94a3b8" stroke-dasharray="8 8" opacity="0.7"/>
+  </g>
+  <line x1="690" y1="150" x2="1010" y2="150" stroke="#fcd34d" stroke-width="2" stroke-dasharray="3 6"/>
+  <text x="1018" y="156" fill="#fcd34d" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700">6.2 A target</text>
+  <text x="1010" y="104" fill="#94a3b8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="16">fixed dwell: 11 A</text>
+  <text x="700" y="326" fill="#cbd5e1" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15">16 V</text>
+  <text x="790" y="326" fill="#cbd5e1" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15">12 V</text>
+  <text x="868" y="326" fill="#cbd5e1" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15">9 V</text>
+  </g>
+<g transform="translate(40,125)"><!-- spark -->
+  <path d="M1170 90l-34 62h26l-30 70 64-84h-30l28-48z" fill="url(#spark)" filter="url(#glow)"/>
+  </g>
+<!-- text -->
+  <text x="56" y="92" fill="#22d3ee" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">TVS RIDE 2026 · ROUND 3 · TEAM WINNERS</text>
+  <text x="56" y="168" fill="url(#title)" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="54" font-weight="800">RTR 160 Ignition Driver</text>
+  <text x="56" y="214" fill="#e2e8f0" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26">Same spark at any battery voltage.</text>
+  <text x="56" y="250" fill="#94a3b8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20">Current-controlled, engine-aware coil driver · MATLAB + Simulink</text>
+  <rect x="56" y="284" width="560" height="6" rx="3" fill="url(#spark)"/>
+</svg>

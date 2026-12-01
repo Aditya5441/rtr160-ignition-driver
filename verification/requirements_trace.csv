@@ -1,0 +1,21 @@
+Req_ID,Requirement,Source,Tests,Counts,Status
+R-E01,"Spark energy >= spec.Emin over 9-16 V","ISO 6518-2 (discharge energy) + project spec",1 2 3 4 6 7 8 12 18 24 36 37 45 47 50 60 61,17 run / 17 pass / 0 fail / 0 info,OK
+R-E02,"Spark duration >= spec.Tmin","ISO 6518-2 (discharge duration) + project spec",1 2 3 4 6 7 8 12 18 24 36 37 45 50,14 run / 14 pass / 0 fail / 0 info,OK
+R-E03,"Peak primary current <= coil Isat","ISO 6518-2 (peak primary current) + coil datasheet",1 2 3 4 5 6 7 8 12 13 14 21 23 26 38 48 49 63,18 run / 18 pass / 0 fail / 0 info,OK
+R-E04,"Charge (dwell) time within limit and within one revolution","ISO 6518-2 (dwell time)",5 13 14 26 38 47 61 62,8 run / 8 pass / 0 fail / 0 info,OK
+R-V01,"Available secondary voltage >= 1.2 x required (engine map), open secondary safe","ISO 6518-2 (secondary voltage)",17 18 19 20,4 run / 4 pass / 0 fail / 0 info,OK
+R-V02,"Switch voltage and dissipation within derated limit","ISO 6518-2 (peak primary voltage) + derating",22,1 run / 1 pass / 0 fail / 0 info,OK
+R-S01,"Function over the operating supply range (9-16 V)","ISO 16750-2 (operating voltage range)",1 2 3 4 8 24 25 26,8 run / 7 pass / 0 fail / 1 info,OK
+R-S02,"Cranking / starting voltage dip: safe, spark when possible","ISO 16750-2 (starting profile)",5 28 41 49,4 run / 4 pass / 0 fail / 0 info,OK
+R-S03,"Over-voltage, jump-start and load-dump level: safe state, no damage","ISO 16750-2 (over-voltage, jump start, load dump)",4 23 49 63,4 run / 4 pass / 0 fail / 0 info,OK
+R-S04,"Under-voltage: lockout, no over-current","ISO 16750-2 (voltage decrease) ",13 23 49 58,4 run / 4 pass / 0 fail / 0 info,OK
+R-T01,"Cold and hot coil resistance (-20 / 120 C, trims at -20 / 120 C ECT)","ISO 16750-4 (temperature)",9 10 39,3 run / 3 pass / 0 fail / 0 info,OK
+R-T02,"Component tolerance, plug wear and fouling","project spec (robustness)",11 12 18 19 24,5 run / 5 pass / 0 fail / 0 info,OK
+R-F01,"Fault handling: sensor faults, open/short plug, signal loss, misfire -> safe state / limp-home","ISO 26262-style safe-state concept",11 13 14 20 21 33 44 48 56 65 66 67,12 run / 12 pass / 0 fail / 0 info,OK
+R-C01,"Crank signal decoding, sync, noise and dropout handling (60-2)","project spec",27 28 29 30 31 32 33 44 50,9 run / 9 pass / 0 fail / 0 info,OK
+R-P01,"Spark timing accuracy (angle error) incl. acceleration and jitter","project spec",36 37 45 47 50 60 61 62,8 run / 8 pass / 0 fail / 0 info,OK
+R-P02,"Energy saving vs fixed-dwell baseline and coil size","project spec (comparison)",15 25 34 35 46,5 run / 2 pass / 0 fail / 3 info,OK
+R-N01,"Engine-conformity: spark map, trims, idle, cranking, knock, enable, rev limit, cam, voltage-demand","project spec (engine model)",36 37 38 39 40 41 42 43 44 45 46 51 52 53 54 55 56 57 58 59 69 70,22 run / 22 pass / 0 fail / 0 info,OK
+R-M01,"ML sensor monitor, learned knock map, tip-in retard, ECT x load trim, table persistence","project spec (controller extensions)",64 65 66 67 68 69 70 71,8 run / 8 pass / 0 fail / 0 info,OK
+R-G01,"Wrapper input order, cam/knock/sensor/battery faults, NaN inputs, held-out ML monitor (gap tests; 75 is a probe expected to expose a hole)","project spec (gap analysis)",72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89,18 run / 16 pass / 2 fail / 0 info,FAIL
+R-X01,"EMC / ISO 7637 transients, reverse polarity, ripple","NOT covered by this model (needs hardware)",,0 run / 0 pass / 0 fail / 0 info,NOT COVERED

@@ -1,0 +1,18 @@
+library,block,ports
+pointcloudlib,pointcloudlib/Lidar Sensor,signal
+acoustic_lib,acoustic_lib/Acoustic Sensors,unknown
+arduinorootlib,arduinorootlib/Sensors,unknown
+c2000lib,c2000lib/Sensors,unknown
+drivinglib,drivinglib/Driving Scenario and Sensor Modeling,unknown
+ee_lib,ee_lib/Sensors & Transducers,unknown
+fusionlib,fusionlib/Multisensor Positioning,unknown
+fusionlib,fusionlib/Tracking Scenario and Sensor Models,unknown
+mcbhdllib,mcbhdllib/Sensor Decoders,unknown
+mcbhdllib,mcbhdllib/Sensorless Estimators,unknown
+navlib,navlib/Multisensor Positioning,unknown
+nvidialib,nvidialib/Sensors,unknown
+raspberrypilib,raspberrypilib/Sensors,unknown
+sdl_lib,sdl_lib/Sensors,unknown
+stm32lib,stm32lib/ Sensors,unknown
+uavlib,uavlib/UAV Scenario and Sensor Modeling,unknown
+vdynlib,vdynlib/Sensors,unknown
