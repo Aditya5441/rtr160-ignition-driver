@@ -70,7 +70,7 @@ TVS Apache RTR 160 4V: 159.7 cc, 62 × 52.9 mm, CR 10:1, 4-valve SOHC, port inje
 It is **calibrated to only two published points** (14.73 Nm at 7500 rpm and 17.55 PS at 9250 rpm) and lands at **14.50 Nm (−1.6 %)** and **17.42 PS (−0.7 %)**.
 
 <p align="center">
-  <img src="assets/engine_overview.png" alt="Full-load torque and power, BSFC, volumetric efficiency, combustion and p-V diagram" width="90%">
+  <img src="assets/engine_full_load.png" alt="Full-load torque and power, BSFC, volumetric efficiency, combustion and p-V diagram" width="90%">
 </p>
 <p align="center"><sub>Full-load performance: peak torque 14.62 Nm at 6500 rpm, peak power 17.42 PS (12.8 kW) at 9250 rpm, best BSFC 267 g/kWh at 4500 rpm.</sub></p>
 
@@ -79,7 +79,7 @@ It is **calibrated to only two published points** (14.73 Nm at 7500 rpm and 17.5
 Six maps over speed 1000–10 500 rpm × MAP 20–100 kPa: torque, BSFC, spark advance (9–45°), required breakdown voltage (2.4–19.9 kV), volumetric efficiency and exhaust temperature (880–1195 K). The spark map is the reference for the controller's rpm × MAP table, the breakdown voltage sets the voltage margin test, and MAP against speed and throttle is the reference for the sensor-fault monitor.
 
 <p align="center">
-  <img src="assets/engine_maps.png" alt="Contour maps of torque, BSFC, spark advance, breakdown voltage, volumetric efficiency and exhaust temperature versus rpm and MAP" width="90%">
+  <img src="assets/engine_maps_contours.png" alt="Contour maps of torque, BSFC, spark advance, breakdown voltage, volumetric efficiency and exhaust temperature versus rpm and MAP" width="90%">
 </p>
 
 <details>
@@ -213,6 +213,7 @@ run_all_tests('qual')        % qualification run: phases P0-P6, FMEA coverage, r
 <summary><b>Notes on running the tests</b></summary>
 <br>
 
+- Add the repo to the MATLAB path first: run `addpath(genpath(pwd))` from the repo root.
 - Tests 64–67 need the engine's `pl_*` export, so run the engine model first.
 - Tests 27–33, 51–71 and 72–89 do not need a Simulink run.
 - Edit **section 1 (CONFIG)** of `run_all_tests.m` to match your model name and logged signal names (`Icoil`, `Vsec`, `Vsw`, `Rgap_cmd`).
@@ -232,7 +233,7 @@ rtr160-ignition-driver/
 ├── verification/    requirements_trace.csv, test_all_runs.csv
 ├── results/         engine plots and CSVs
 ├── assets/          images used in this README
-└── docs/            Round 3 deck
+└── docs/            Round 3 deck and its images
 ```
 
 ## ⚠️ Known limitations
